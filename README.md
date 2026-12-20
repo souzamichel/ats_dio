@@ -19,6 +19,16 @@ O **SuaVaga** resolve essa dor permitindo que qualquer candidato (em vagas gerai
 
 ---
 
+## 🗺️ Status das Etapas do Projeto
+
+- [x] **Etapa 1 — Estruturação Inicial e Escopo:** Repositório configurado e requisitos do núcleo definidos.
+- [x] **Etapa 2 — Construção do Mega Prompt (Markdown):** Definição do **SuaVaga** (`shadcn/ui`, paleta Azul Royal + Ardósia, fluxo de análise e regra ética).
+- [x] **Etapa 3 — Implementação do MVP:** Aplicação construída em **React + TypeScript + Tailwind CSS + Vite** com análise de match, palavras-chave encontradas/ausentes e reestruturação ATS-friendly.
+- [x] **Etapa 4 — Exportação em PDF & Build:** Exportação direta para `.pdf` via `jsPDF`, botão de cópia rápida e build de produção validado.
+- [x] **Etapa 5 — Publicação e Portfólio:** Deploy na branch `gh-pages` (GitHub Pages), prints de uso adicionados e documentação completa no `README.md`.
+
+---
+
 ## ⚙️ 2. Como a análise funciona (da vaga colada ao currículo ajustado)
 
 1. **Entrada de Dados:** O usuário cola a **Descrição da Vaga** e o **Currículo Atual** (ou clica em *Carregar Exemplo* para testar).
