@@ -2,6 +2,8 @@
 
 > Projeto prático desenvolvido para o desafio da **DIO (Digital Innovation One)**: construir uma aplicação web que compara um currículo com a descrição de uma vaga e gera uma versão **ATS-friendly** — melhorando a apresentação **sem nunca inventar experiências que o candidato não possui**.
 
+🚀 **Acesse a aplicação publicada (GitHub Pages):** [https://souzamichel.github.io/ats_dio/](https://souzamichel.github.io/ats_dio/)
+
 ---
 
 ## 📌 1. Qual problema a aplicação resolve?
