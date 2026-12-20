@@ -14,9 +14,9 @@ Muitos currículos de bons profissionais são descartados antes mesmo de chegare
 
 - [x] **Etapa 1 — Estruturação Inicial e Escopo:** Repositório configurado e requisitos do núcleo definidos.
 - [x] **Etapa 2 — Construção do Mega Prompt (Markdown):** Definição do **SuaVaga** (`shadcn/ui`, paleta Azul Royal + Ardósia, fluxo de análise e regra ética).
-- [ ] **Etapa 3 — Primeira Versão no Lovable:** Geração no Lovable (modo *Plan* / *Build*) e testes com vaga e currículo reais.
-- [ ] **Etapa 4 — Refinamento & Exportação:** Ajustes pontuais na interface e validação da exportação em PDF.
-- [ ] **Etapa 5 — Publicação e Portfólio:** Deploy público no Lovable, código sincronizado no GitHub e evidências visuais (prints).
+- [x] **Etapa 3 — Implementação do MVP:** Aplicação construída em **React + TypeScript + Tailwind CSS + Vite** com análise de match, palavras-chave encontradas/ausentes e reestruturação ATS-friendly.
+- [x] **Etapa 4 — Exportação em PDF & Build:** Exportação direta para `.pdf` via `jsPDF`, botão de cópia rápida e build de produção validado.
+- [ ] **Etapa 5 — Publicação e Portfólio:** Deploy público (GitHub Pages / Vercel) e adição dos prints de uso no `README.md`.
 
 ---
 
