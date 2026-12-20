@@ -39,12 +39,14 @@ export default function App() {
   const [jobDescription, setJobDescription] = useState('');
   const [resumeText, setResumeText] = useState('');
   const [result, setResult] = useState<AtsAnalysisResult | null>(null);
+  const [editableResume, setEditableResume] = useState('');
   const [copied, setCopied] = useState(false);
 
   const handleAnalyze = () => {
     if (!jobDescription.trim() || !resumeText.trim()) return;
     const analysis = analyzeResumeAts(jobDescription, resumeText);
     setResult(analysis);
+    setEditableResume(analysis.optimizedResume);
   };
 
   const handleLoadExample = () => {
@@ -60,15 +62,15 @@ export default function App() {
   };
 
   const handleCopy = async () => {
-    if (!result) return;
-    await navigator.clipboard.writeText(result.optimizedResume);
+    if (!editableResume) return;
+    await navigator.clipboard.writeText(editableResume);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
 
   const handleExportPdf = () => {
-    if (!result) return;
-    exportResumeToPdf(result.optimizedResume);
+    if (!editableResume) return;
+    exportResumeToPdf(editableResume);
   };
 
   const canAnalyze = jobDescription.trim().length > 10 && resumeText.trim().length > 10;
@@ -298,9 +300,13 @@ export default function App() {
                 </div>
               </div>
 
-              <pre className="max-h-[420px] overflow-auto whitespace-pre-wrap rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4 font-mono text-xs leading-relaxed text-[#0F172A]">
-                {result.optimizedResume}
-              </pre>
+              <textarea
+                value={editableResume}
+                onChange={(e) => setEditableResume(e.target.value)}
+                rows={16}
+                aria-label="Currículo ajustado editável"
+                className="w-full resize-y rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4 font-mono text-xs leading-relaxed text-[#0F172A] focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20"
+              />
             </div>
           </section>
         )}

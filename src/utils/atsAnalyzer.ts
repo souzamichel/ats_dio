@@ -119,7 +119,9 @@ export function analyzeResumeAts(jobDescription: string, resumeText: string): At
 
   for (const kw of keywords) {
     const normKw = normalizeText(kw);
-    if (normalizedResume.includes(normKw)) {
+    const escaped = normKw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(`(^|[^a-z0-9])${escaped}([^a-z0-9]|$)`, 'i');
+    if (regex.test(normalizedResume)) {
       foundKeywords.push(kw);
     } else {
       missingKeywords.push(kw);

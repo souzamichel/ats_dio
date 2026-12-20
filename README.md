@@ -98,3 +98,10 @@ ats_dio/
     ├── 02-mega-prompt-lovable.md          # Mega Prompt em Markdown
     └── assets/                            # Prints da aplicação em execução
 ```
+
+---
+
+## ✨ Melhorias Implementadas (v1.1)
+
+- **Match com fronteira de palavra (`word-boundary`):** evita falsos positivos na comparação de termos (ex.: `"java"` não casa mais indevidamente dentro de `"javascript"`).
+- **Currículo ajustado editável:** o resultado ATS-friendly agora pode ser editado diretamente na tela antes de copiar ou exportar para `.pdf`.
