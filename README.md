@@ -13,9 +13,9 @@ Muitos currículos de bons profissionais são descartados antes mesmo de chegare
 ## 🗺️ Status das Etapas do Projeto
 
 - [x] **Etapa 1 — Estruturação Inicial e Escopo:** Repositório configurado e requisitos do núcleo definidos.
-- [ ] **Etapa 2 — Construção do Mega Prompt (Markdown):** Definição de identidade visual (`shadcn/ui` + paleta), fluxo de análise e regras éticas.
+- [x] **Etapa 2 — Construção do Mega Prompt (Markdown):** Definição do **SuaVaga** (`shadcn/ui`, paleta Azul Royal + Ardósia, fluxo de análise e regra ética).
 - [ ] **Etapa 3 — Primeira Versão no Lovable:** Geração no Lovable (modo *Plan* / *Build*) e testes com vaga e currículo reais.
-- [ ] **Etapa 4 — Refinamento & Exportação:** Ajustes pontuais na interface e exportação do currículo (ex.: PDF / `.docx`).
+- [ ] **Etapa 4 — Refinamento & Exportação:** Ajustes pontuais na interface e validação da exportação em PDF.
 - [ ] **Etapa 5 — Publicação e Portfólio:** Deploy público no Lovable, código sincronizado no GitHub e evidências visuais (prints).
 
 ---
@@ -27,7 +27,8 @@ ats_dio/
 ├── README.md                              # Documentação principal do projeto
 ├── .gitignore                             # Proteção contra versionamento de segredos e builds
 └── docs/
-    └── 01-planejamento-e-escopo.md        # Escopo do núcleo, regra ética e checklist de entrega
+    ├── 01-planejamento-e-escopo.md        # Escopo do núcleo, regra ética e checklist de entrega
+    └── 02-mega-prompt-lovable.md          # Mega Prompt completo do SuaVaga para o Lovable
 ```
 
 ---
